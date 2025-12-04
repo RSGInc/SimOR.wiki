@@ -8,8 +8,8 @@ The base install of Visum 2026 comes with Python 3.13, but it may be missing pac
 
 1. Open a "Command Prompt"
 
-1. In the "Command Prompt", type: cd [FOLDER PATH COPIED IN STEP 2]
-This will set the "site-packages" folder as the working directory and the destination for library installs
+1. In the "Command Prompt", type: cd [FOLDER PATH COPIED IN STEP 2] 
+ > This will set the "site-packages" folder as the working directory and the destination for library installs
 
 1. Navigate to the "Python" folder 2 directories above "site-packages". Copy the full file path of the "python.exe" file by right clicking it and selecting "Copy as path"
 
