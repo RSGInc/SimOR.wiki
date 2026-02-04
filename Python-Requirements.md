@@ -1,4 +1,6 @@
-# Visum 2026 utilizes Python 3.13.
+# Primary Visum Package Installation Procedure
+
+Visum 2026 utilizes Python 3.13.
 
 The base install of Visum 2026 comes with Python 3.13, but it may be missing packages required for the OR Metro model. To install the necessary packages on Windows, complete the following steps:
 
@@ -19,3 +21,24 @@ Note: The following procedure may target other Python 3.13 installations on your
 1. To install a package, type in the command prompt: python -m pip install [Package to Install]
 
 1. Click Enter to install the package and repeat step 7 for all necessary packages
+
+
+# Secondary Visum Package Installation Procedure
+
+Visum 2026 utilizes Python 3.13.
+
+The base install of Visum 2026 comes with Python 3.13, but it may be missing packages required for the OR Metro model. To install the necessary packages on Windows, complete the following steps:
+
+1. Navigate to the Visum 2026 installation folder at "C:\Program Files\PTV Vision\PTV Visum 2026\" and then further to "Exe\Python\" (or similar, it depends on your machine's configuration)
+
+1. Open a Command Prompt as an Administrator and type: cd <Path to the Python folder>
+
+1. Download or Copy/Paste into a text editor and save as "get-pip.py" in the Python folder.
+
+1. Check if the "Scripts" folder is present in the Python folder. If not, go to Step 5, if so, go to Step 7.
+
+1. Install pip. Type: python get-pip.py
+
+1. To install the packages themselves and avoid the Users Python installations, type: python -m pip --isolated install <package name> --force-reinstall
+
+1. Reopen Visum if it is already open to reset the package in the environment
