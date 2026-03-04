@@ -16,7 +16,7 @@ Note: The following procedure may target other Python 3.13 installations on your
 
 1. Check if the "Scripts" folder is present in the Python folder. If not, go to Step 6, if so, go to Step 8.
 
-1. Download or Copy/Paste into a text editor and save as a python script file "get-pip.py" in the Python folder.
+1. Copy "get-pip.py" from the /_setup folder located in the model directory into the /Python folder (the current working directory).
 
 1. Install pip. Type: python get-pip.py
 
