@@ -1,3 +1,6 @@
+
+### * = User Input in Version File Network Object Table Required
+
 ## Transport Systems
 
 * a - BRT
@@ -84,6 +87,5 @@
 1. RUN_TIME - Working transit run time - Used to funnel run time into each transit route at the stop-to-stop level
 
 
-## * = User Input in Version File Network Object Table Required
 
 
