@@ -1,17 +1,33 @@
+## Transport Systems
+
+1. a - BRT
+1. b - bus
+1. e - Streetcar
+1. ht - Heavy Truck
+1. i - KnR Access
+1. k - Bike
+1. l - LRT
+1. mt - Medium Truck
+1. r - Commuter Rail
+1. s - SOV
+1. sr2 - Shared Ride 2
+1. sr3 - Shared Ride 3+
+1. w - Walk to Transit
+1. wlk - Walk (as transportation)
 
 ## Links
 
-1. FWY_CAP_1HR - 1-hour freeway capacity - Used to store per hour freeway capacity
-1. APP_CAP_1HR - 1-hour approach link capacity - Used to store per hour capacity on approach links
-1. MB_CAP_1HR - 1-hour midblock capacity - Used to store per hour midblock (non-freeway) capacity
-1. [Period]_METER - Period ramp meter link capacity - Used to store per hour ramp meter capacity by period
+1. FWY_CAP_1HR* - 1-hour freeway capacity - Used to store per hour freeway capacity
+1. APP_CAP_1HR* - 1-hour approach link capacity - Used to store per hour capacity on approach links
+1. MB_CAP_1HR* - 1-hour midblock capacity - Used to store per hour midblock (non-freeway) capacity
+1. [Period]_METER* - Period ramp meter link capacity - Used to store per hour ramp meter capacity by period
 1. HOURLY_ROADWAY_CAP - 1-hour roadway capacity - Used to store per hour roadway capacity, later multiplied by the number of hours in a period
 1. ADDVAL3 - User value 3 - Used as midblock capacity per period in the custom VDF function (Metro)
 
 1. [Period]_TTC - Congested travel time by period - Used for auto skimming and transit run times
 1. ADDVAL1 - Set to congested travel time by period - Used as the working field to skim congested auto time by period
 
-1. [Period]_[Mode]_TOLL - Toll by period and mode - Used for generalized cost calculation, gen cost = auto impedance for skimming
+1. [Period]_[Mode]_TOLL* - Toll by period and mode - Used for generalized cost calculation, gen cost = auto impedance for skimming
 1. ADDVAL2 - Generalized cost by period - Used as the working field for skimming impedance
 
 ## Nodes
@@ -37,8 +53,8 @@
 1. iscrr - Equals 1 if the stop serves commuter rail - Used for stop type determination
 1. islrt - Equals 1 if the stop serves LRT - Used for stop type determination
 1. isscr - Equals 1 if the stop serves Streetcar - Used for stop type determination
-1. istc (USER INPUT) - Transit center flag - Used for stop type determination
-1. istm (USER INPUT) - Transit mall flag - Used for stop type determination
+1. istc* - Transit center flag - Used for stop type determination
+1. istm* - Transit mall flag - Used for stop type determination
 1. op_bushr - Number of buses serving the stop in off peak hours - Used for stop type determination
 1. sttyp - Stop type, defines the desireablity of a stop, "A,B,C" > "D" > "E" - Used to set the stc and wtpf
 1. stcon - Stop type constant value depending on the stop type - Skimmed during transit skimming, with the "average stop type constant skim" being the sum of the stop type constants at the stops a path boarded a vehicle at, divided by number of boardings
@@ -46,13 +62,13 @@
 
 ## Line Routes
 
-1. AM4/MD6/PM4/EV5/NT5 (USER INPUT) - Transit headway by period, with length in hours designations (could be changed) 
+1. AM4/MD6/PM4/EV5/NT5* - Transit headway by period, with length in hours designations (could be changed) 
 1. op_bushr - Off-peak buses per hour (route level) - Aggregated to the stop area level in the transit skimming setup script
 
 ## Line Route Items
 
-1. EMME_DWT - Dwell time from Emme network - Used to set dwell time at the time profile items level
-1. EMME_TTFINDEX - Travel time index from Emme network - Used to set transit run times
+1. EMME_DWT* - Dwell time from Emme network - Used to set dwell time at the time profile items level
+1. EMME_TTFINDEX* - Travel time index from Emme network - Used to set transit run times
 
 ## Time Profiles
 
@@ -66,6 +82,6 @@
 1. RUN_TIME - Working transit run time - Used to funnel run time into each transit route at the stop-to-stop level
 
 
-
+* = User Input in Version File Table Required
 
 
