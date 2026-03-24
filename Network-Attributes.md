@@ -17,6 +17,8 @@
 
 ## Links
 
+1. TSysSet* - Transport Systems Allowed on the link - Used to control modes by link and to filter walk links for the MAZ skims
+1. TypeNO* - Link type - Used to define default speeds and clean up the network for intersection counts in the MAZ skims
 1. FWY_CAP_1HR* - 1-hour freeway capacity - Used to store per hour freeway capacity
 1. APP_CAP_1HR* - 1-hour approach link capacity - Used to store per hour capacity on approach links
 1. MB_CAP_1HR* - 1-hour midblock capacity - Used to store per hour midblock (non-freeway) capacity
@@ -82,6 +84,6 @@
 1. RUN_TIME - Working transit run time - Used to funnel run time into each transit route at the stop-to-stop level
 
 
-* = User Input in Version File Table Required
+* = User Input in Version File Network Object Table Required
 
 
