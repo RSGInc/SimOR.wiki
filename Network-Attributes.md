@@ -2,7 +2,6 @@
 ### * = User Input in Version File Network Object Table Required
 
 ## Transport Systems
-
 * a - BRT
 * b - bus
 * e - Streetcar
@@ -18,6 +17,8 @@
 * w - Walk to Transit
 * wlk - Walk (as transportation)
 
+# Private Transport (PrT)
+
 ## Network Attributes
 1. Walk_Speed - Defines the walk speed for wlk and w transport systems over network connectors - Used in transit skimming
 1. Connector_Vehicle_Speed - Defines the vehicle speed over network connectors - Used in transit skimming
@@ -31,11 +32,14 @@
 1. MB_CAP_1HR* - 1-hour midblock capacity - Used to store per hour midblock (non-freeway) capacity
 1. [Period]_METER* - Period ramp meter link capacity - Used to store per hour ramp meter capacity by period
 1. HOURLY_ROADWAY_CAP - 1-hour roadway capacity - Used to store per hour roadway capacity, later multiplied by the number of hours in a period
+  > * Metro: Gets filled by the capacity calculation steps in the procedure sequence
+  > * SKATS: Is static
 1. ADDVAL3 - User value 3 - Used as midblock capacity per period in the custom VDF function (Metro)
 1. [Period]_TTC - Congested travel time by period - Used for auto skimming and transit run times
 1. ADDVAL1 - Set to congested travel time by period - Used as the working field to skim congested auto time by period
 1. [Period]_[Mode]_TOLL* - Toll by period and mode - Used for generalized cost calculation, gen cost = auto impedance for skimming
 1. ADDVAL2 - Generalized cost by period - Used as the working field for skimming impedance
+1. CapPrT - Visum's capacity field - Used in the Volume-Delay Function
 
 ## Nodes
 1. Boarding Penalty - Boarding penalty for transit based on the highest order transit available at the stop at that node - Used in transit skimming
@@ -49,6 +53,9 @@
 1. TSYS_HOLDING - Saves values from TSysSet - Used for KnR skimming, which adjusts the TSysSet field to temporarily accommodate the KnR (i) mode
 1. ADDVAL1 - Travel time by period
 1. ADDVAL2 - Generalized cost for impedance calculation
+
+
+# Public Transport (PuT)
 
 ## Stop Areas
 1. isbrt - Equals 1 if the stop serves BRT - Used for stop type determination
