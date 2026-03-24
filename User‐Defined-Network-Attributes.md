@@ -1,19 +1,19 @@
 ## Transport Systems
 
-a - BRT
-b - bus
-e - Streetcar
-ht - Heavy Truck
-i - KnR Access
-k - Bike
-l - LRT
-mt - Medium Truck
-r - Commuter Rail
-s - SOV
-sr2 - Shared Ride 2
-sr3 - Shared Ride 3+
-w - Walk to Transit
-wlk - Walk (as transportation)
+* a - BRT
+* b - bus
+* e - Streetcar
+* ht - Heavy Truck
+* i - KnR Access
+* k - Bike
+* l - LRT
+* mt - Medium Truck
+* r - Commuter Rail
+* s - SOV
+* sr2 - Shared Ride 2
+* sr3 - Shared Ride 3+
+* w - Walk to Transit
+* wlk - Walk (as transportation)
 
 ## Links
 
