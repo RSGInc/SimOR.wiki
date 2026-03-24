@@ -1,4 +1,3 @@
-# User-Defined Network Attributes
 
 ## Links
 
@@ -8,8 +7,12 @@
 1. [Period]_METER - Period ramp meter link capacity - Used to store per hour ramp meter capacity by period
 1. HOURLY_ROADWAY_CAP - 1-hour roadway capacity - Used to store per hour roadway capacity, later multiplied by the number of hours in a period
 1. ADDVAL3 - User value 3 - Used as midblock capacity per period in the custom VDF function (Metro)
+
 1. [Period]_TTC - Congested travel time by period - Used for auto skimming and transit run times
+1. ADDVAL1 - Set to congested travel time by period - Used as the working field to skim congested auto time by period
+
 1. [Period]_[Mode]_TOLL - Toll by period and mode - Used for generalized cost calculation, gen cost = auto impedance for skimming
+1. ADDVAL2 - Generalized cost by period - Used as the working field for skimming impedance
 
 ## Nodes
 
@@ -24,6 +27,8 @@
 ## Connectors
 
 1. TSYS_HOLDING - Saves values from TSysSet - Used for KnR skimming, which adjusts the TSysSet field to temporarily accommodate the KnR (i) mode
+1. ADDVAL1 - Travel time by period
+1. ADDVAL2 - Generalized cost for impedance calculation
 
 ## Stop Areas
 
@@ -39,5 +44,28 @@
 1. stcon - Stop type constant value depending on the stop type - Skimmed during transit skimming, with the "average stop type constant skim" being the sum of the stop type constants at the stops a path boarded a vehicle at, divided by number of boardings
 1. wtpf - Wait Time Perception Factor applied to wait times depending on the stop type - Used in transit skimming
 
-## 
+## Line Routes
+
+1. AM4/MD6/PM4/EV5/NT5 (USER INPUT) - Transit headway by period, with length in hours designations (could be changed) 
+1. op_bushr - Off-peak buses per hour (route level) - Aggregated to the stop area level in the transit skimming setup script
+
+## Line Route Items
+
+1. EMME_DWT - Dwell time from Emme network - Used to set dwell time at the time profile items level
+1. EMME_TTFINDEX - Travel time index from Emme network - Used to set transit run times
+
+## Time Profiles
+
+1. Headway_Halved - Period headway divided by 2 - Used for "Optimal strategies" headway-based transit skimming, which incorrectly calculates wait time as the headway value, so we divide it in half preemptively
+1. HEADWAY(AP) - Working headway field - NOT USER DEFINED but this is the field Visum recognizes as headway for transit skimming
+1. ivpf - In-vehicle perception factor - Used to skim in-vehicle time as part of the transit impedance function. Depends on the period and transit mode
+
+## Time Profile Items
+
+1. DWELL_TIME - Working transit dwell time - Used to funnel dwell time into each transit route at the stop level
+1. RUN_TIME - Working transit run time - Used to funnel run time into each transit route at the stop-to-stop level
+
+
+
+
 
