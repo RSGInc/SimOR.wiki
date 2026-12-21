@@ -1,10 +1,10 @@
 # Primary Visum Package Installation Procedure
 
-Packages Requiring Installation
-tables
-pandas
-os
-openmatrix
+### Packages Requiring Installation
+* tables
+* pandas
+* os
+* openmatrix
 
 Visum 2026 utilizes Python 3.13.
 
