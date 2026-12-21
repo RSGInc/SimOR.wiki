@@ -1,6 +1,6 @@
 # Primary Visum Package Installation Procedure
 
-### Packages Requiring Installation
+Packages Requiring Installation
 * tables
 * pandas
 * os
