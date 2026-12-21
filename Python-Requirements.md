@@ -26,7 +26,7 @@ Note: The following procedure may target other Python 3.13 installations on your
 
 1. To install a package, type in the command prompt: python -m pip install [Package to Install]
 
-1. Click Enter to install the package and repeat step 7 for all necessary packages
+1. Click Enter to install the package and repeat step 10 for all necessary packages
 
 
 # Secondary Visum Package Installation Procedure
